@@ -14,6 +14,7 @@ The soldier Health Monitoring and Location Tracking System using IoT is an intel
 * Emergency alert system.
 * Portable and battery powered design.
 * Continuous health monitoring dashboard.
+
 ### COMPONENTS/TECHNOLOGIES USED
 * Arduino IDE
 * IoT
@@ -24,9 +25,13 @@ The soldier Health Monitoring and Location Tracking System using IoT is an intel
 * Li-Po Battery
 * GPS Technology
 * GSM Communication
+  
 ### BLOCK DIAGRAM
+
 <img width="888" height="661" alt="WhatsApp Image 2026-07-08 at 12 28 17 PM" src="https://github.com/user-attachments/assets/4ef91cfe-070e-4838-9d43-a709fb6102ab" />
+
 ### WORKING FLOW OF TRACKING SYSTEM
+
 <img width="1000" height="805" alt="WhatsApp Image 2026-07-08 at 12 28 40 PM" src="https://github.com/user-attachments/assets/367fd94d-6888-4b5a-acdb-2743e826744b" />
 
 ### HOW THE PROJECT WORKS
