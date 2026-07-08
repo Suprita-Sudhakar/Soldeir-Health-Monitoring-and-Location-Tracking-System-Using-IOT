@@ -50,7 +50,7 @@ The soldier Health Monitoring and Location Tracking System using IoT is an intel
 https://github.com/user-attachments/assets/79ada72e-6386-450d-919f-0c5260deb654
 
 ### FUTURE ENHANCEMENTS
-Mobile Apllication
-AI Based Health Prediction
-Machine Learning Analytics
+* Mobile Apllication
+* AI Based Health Prediction
+* Machine Learning Analytics
 
